@@ -1,4 +1,4 @@
-# **Getting Started**
+# **Using The App**
 
 ## Main Menu
 After launching the app, you will be presented with a main menu with lesson buttons to start lessons on different animal groups.

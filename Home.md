@@ -25,5 +25,8 @@ Welcome to the All-About-Animals-Lesson-App wiki!
 * The lessons include a "Quiz" button that allows users to test their knowledge on the lesson content.
 * The interactive quizzes would enhance learning by providing immediate feedback on the users' understanding of the material
 
-
+# Accessibility
+* Font Type: Users can change the font type of the lesson text to suit their reading preferences. Options include Arial, Century Gothic, Times New Roman, Calibri, and Verdana.
+* Font Size: Users can adjust the font size of the lesson text to enhance readability. The size options range from 12 to 16.
+* Themes: The app supports multiple themes (e.g., Light Theme, Dark Theme, Sepia), allowing users to switch between different visual styles.
 

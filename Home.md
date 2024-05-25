@@ -1,4 +1,8 @@
-Welcome to the All-About-Animals-Lesson-App wiki!
+<div align=center>
+
+ <# Welcome to the Animals_Lesson_App wiki!>
+
+</div>
 
 <div align=center>
 

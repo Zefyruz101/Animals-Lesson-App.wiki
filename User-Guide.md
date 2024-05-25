@@ -53,5 +53,43 @@ At the end of each lesson there is an option of taking a quiz based on the selec
 * Located at the bottom of the lesson frame.
 * Click the "Quiz" button to start the quiz for that lesson.
 
+### Answering Questions
+1. Question Display:
+* Each question would be centred and displayed at the top of the quiz window.
+
+2. Choice Buttons:
+* There will be four buttons below the question, each representing a different answer choice.
+* The question and the choices should be read carefully.
+* Once you have chosen an answer, click on your desired button. Once clicked, all buttons will be disabled to prevent multiple selection, so choose carefully!
+
+### Receiving Feedback
+1. Correct Answers:
+* If your selected choice is correct a feedback label will display "Correct!" in green text. Your score will increase by one point.
+
+2. Incorrect Answers:
+* If your selected choice is incorrect, the feedback label will display "Incorrect!" followed by the correct answer in red text.
+
+### Moving to the Next Question
+1. Next Button:
+* Click the "Next" button to move to the next question. This button is only enabled after you have selected an answer for the current question.
+
+2. Question Number Tracking:
+* The question number tracking label will update to reflect your progress through the quiz (e.g., "Question: 2/10").
+
+3. Repeating the Process:
+* The next question will be displayed, and you will repeat the process of selecting an answer and receiving feedback.
+
+### Completing the Quiz
+1. Final Question:
+* Upon answering the final question, click the "Next" to complete the quiz.
+
+2. Checking Quiz Score:
+* After the completion of the quiz, a message box will appear displaying your final score.
+
+3. Closing the Quiz Window:
+* Click "OK" in the message box to close the quiz window and return to the lesson or main menu.
+
+
+
 
 

@@ -14,11 +14,16 @@ Welcome to the All-About-Animals-Lesson-App wiki!
 * The main interface presents users with options to choose from different animal lessons.
 * Users can click on buttons to access lessons about mammals, birds, and fish.
 
-**2. Lesson Content:**
+### **2. Lesson Content:**
 * Each lesson is displayed in a separate frame within the app, providing comprehensive information about the selected animal group.
 * The lesson content covers various aspects that range from learning about habitats, behaviors as well as the physical features of the animals.
 
-**3. Navigation**
+### **3. Navigation**
+* Each lesson frame includes a "Back" button that allows users to return to the main menu easily.
+
+### **4. Interactivity**
+* The lessons include a "Quiz" button that allows users to test their knowledge on the lesson content.
+* The interactive quizzes would enhance learning by providing immediate feedback on the users' understanding of the material
 
 
 

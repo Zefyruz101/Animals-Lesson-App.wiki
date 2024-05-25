@@ -1,6 +1,6 @@
 <div align=center>
 
- <# Welcome to the Animals_Lesson_App wiki!>
+ # Welcome to the Animals_Lesson_App wiki!
 
 </div>
 

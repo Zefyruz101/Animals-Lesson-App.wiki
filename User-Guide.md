@@ -10,6 +10,7 @@ After launching the app, you will be presented with a main menu with lesson butt
 
 ## Navigating Lessons
 Each lesson provides detailed content on the selected animal group and covers various aspects that range from learning about habitats, behaviours as well as the physical features of the animals.
+
 **1. Back Button:**
 * Located at the top-left corner of the lesson frame.
 * Click to return to the main menu.

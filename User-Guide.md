@@ -3,7 +3,7 @@
 ## Main Menu
 After launching the app, you will be presented with a main menu with lesson buttons to start lessons on different animal groups.
 
-1. Lesson Buttons:
+**1. Lesson Buttons:**
   * **Lesson on Mammals:** Click on this button to start the lesson on mammals.
   * **Lesson on Birds:** Click on this button to start the lesson on birds.
   * **Lesson on Fish:** Click on this button to start the lesson on fish.

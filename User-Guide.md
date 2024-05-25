@@ -48,7 +48,7 @@ The lesson content will be resized accordingly.
 
 ## Taking a Quiz
 At the end of each lesson there is an option of taking a quiz based on the selected lesson content.
-Quiz Button:
+1. Quiz Button:
 * Located at the bottom of the lesson frame.
 * Click the "Quiz" button to start the quiz for that lesson.
 

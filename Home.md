@@ -11,4 +11,4 @@ Welcome to the All-About-Animals-Lesson-App wiki!
 
 # Features and Functionality
 1. Main Menu
-* The main interface presents users with options to choose from different animal lessons.
+  * The main interface presents users with options to choose from different animal lessons.

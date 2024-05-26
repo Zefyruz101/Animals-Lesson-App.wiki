@@ -1,0 +1,1 @@
+Any Problems? Visit the [Discussions](https://github.com/Zefyruz101/Animals-Lesson-App/discussions/1) page or submit a bug report in the [Issues](https://github.com/Zefyruz101/Animals-Lesson-App/issues) section.

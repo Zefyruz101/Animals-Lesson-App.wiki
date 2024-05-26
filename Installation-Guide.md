@@ -5,11 +5,12 @@ Before installing the Animal Lesson App, please ensure that your computer meets 
 * **RAM:** 2GB minimum
 * **Disk Space:** 150 MB minimum
 
-# Downloading the App
+# Downloading from Executable File
+## Downloading the App
 * Click on the download link to start downloading the Animal_Lesson_App.exe file.
 * Save the file to a convenient location on your computer, such as the Desktop or Downloads folder.
 
-# Installing the App
+## Installing the App
 1. Navigate to the Download File:
 * Go to the location where you saved the Animal_Lesson_App.exe file.
 

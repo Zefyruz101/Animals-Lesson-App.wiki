@@ -21,6 +21,7 @@ Each lesson provides detailed content on the selected animal group and covers va
 
 ## Customising the Lessons
 The app allows you to customise the appearance and readability of the lesson content through the menu bar located at the top of each lesson frame.
+
 ### Changing Themes
 1. Click on the "Themes" menu in the menu bar.
 2. Select your preferred theme

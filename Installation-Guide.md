@@ -19,4 +19,4 @@ Before installing the Animal Lesson App, please ensure that your computer meets 
 * If a security warning appears, confirm that you want to run the file.
 
 # Running the App
-* Once the app is open, you can navigate through the lessons, quizzes, and settings as described in the User Guide.
+* Once the app is open, you can navigate through the lessons, quizzes, and settings as described in the [User Guide](https://github.com/Zefyruz101/Animals-Lesson-App/wiki/User-Guide).

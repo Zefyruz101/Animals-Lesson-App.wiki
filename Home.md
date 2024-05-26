@@ -32,7 +32,7 @@
 # Accessibility
 * Font Type: Users can change the font type of the lesson text to suit their reading preferences. Options include Arial, Century Gothic, Times New Roman, Calibri, and Verdana.
 * Font Size: Users can adjust the font size of the lesson text to enhance readability. The size options range from 12 to 16.
-* Themes: The app supports multiple themes (e.g., Light Theme, Dark Theme, Sepia), allowing users to switch between different visual styles.
+* Themes: The app supports multiple themes (e.g. Light Theme, Dark Theme, Sepia), allowing users to switch between different visual styles.
 
 **The app ensures that any changes made to the font type, font size, and theme are applied across all lessons, providing a consistent experience.**
 **These settings are remembered throughout the app's runtime, ensuring that user preferences are maintained as they navigate between lessons.**

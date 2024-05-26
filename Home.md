@@ -40,6 +40,6 @@
 # Acknowledgements
 * Codemy.com: Provided tutorials regarding the development of GUI's using Tkinter. 
 * Stack Overflow: Helped in resolving any general bugs in which I had encountered during the development of my code.
-* ChatGPT was used in helping debug the program during the development process. It was the only time AI was used.
+* ChatGPT was used in helping debug the program during the development process. ChatGPT had identified the general location of errors, with the implementation of logical solutions being done by myself, it was the only time AI was used.
 
 

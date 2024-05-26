@@ -12,7 +12,7 @@ Before installing the Animal Lesson App, please ensure that your computer meets 
 
 ## Installing the App
 1. Navigate to the Download File:
-* Go to the location where you saved the Animal_Lesson_App.exe file.
+* Go to the location where you have saved the Animal_Lesson_App.exe file.
 
 2. Run the Installer:
 * Double-click the Animal_Lesson_App.exe file to start the installation process.

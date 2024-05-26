@@ -37,4 +37,9 @@
 **The app ensures that any changes made to the font type, font size, and theme are applied across all lessons, providing a consistent experience.**
 **These settings are remembered throughout the app's runtime, ensuring that user preferences are maintained as they navigate between lessons.**
 
+# Acknowledgements
+* Codemy.com: Provided tutorials regarding the development of GUI's using Tkinter. 
+* Stack Overflow: Helped in resolving any general bugs in which I had encountered during the development of my code.
+* ChatGPT was used in helping debug the program during the development process. It was the only time AI was used.
+
 
